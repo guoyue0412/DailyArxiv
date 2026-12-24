@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 23, 2026
+title: Latest 15 Papers - December 24, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/guoyue0412/DailyArxiv) page for a better reading experience and more papers.**
@@ -7,57 +7,57 @@ labels: documentation
 ## Vision-Language-Action (VLA)
 | **Title** | **Date** | **Directions** | **Comment** |
 | --- | --- | --- | --- |
-| **[Ordered Action Transport for Generative Robot Policies](http://arxiv.org/abs/2612.37738v1)** | 2026-12-22 | VLA, WAM |  |
-| **[PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](http://arxiv.org/abs/2612.37657v1)** | 2026-12-22 | VLA, WAM | <details><summary>10 pa...</summary><p>10 pages, 7 figures, 5 tables. Project Page: https://wu-didi.github.io/PipeKV/</p></details> |
-| **[Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](http://arxiv.org/abs/2612.37610v1)** | 2026-12-22 | VLA |  |
-| **[STeP: Signal Temporal Logic for Precise Specifications for Action Generation with Vision Language Models](http://arxiv.org/abs/2607.18580v3)** | 2026-12-22 | VLA | <details><summary>9 Pag...</summary><p>9 Pages, 5 Figures, 3 Tables</p></details> |
-| **[PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction](http://arxiv.org/abs/2612.37531v1)** | 2026-12-22 | VLA | <details><summary>8 pag...</summary><p>8 pages. Project page: https://hea1or.github.io/PER/</p></details> |
-| **[Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies](http://arxiv.org/abs/2508.20072v5)** | 2026-12-22 | VLA |  |
-| **[EndoVLA-OOV: Language-Conditioned Out-of-View Target Acquisition in Robotic Endoscopy](http://arxiv.org/abs/2610.24747v2)** | 2026-12-22 | VLA |  |
-| **[Learning to Generalize across Visual Domains for Vision-Language-Action Models](http://arxiv.org/abs/2612.37227v1)** | 2026-12-22 | VLA |  |
-| **[InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification](http://arxiv.org/abs/2612.37219v1)** | 2026-12-22 | VLA |  |
-| **[ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](http://arxiv.org/abs/2612.37085v1)** | 2026-12-22 | VLA |  |
-| **[Parallelizing Flows for One-Pass Action Generation](http://arxiv.org/abs/2612.37079v1)** | 2026-12-22 | VLA, WAM |  |
-| **[What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation](http://arxiv.org/abs/2611.16246v5)** | 2026-12-22 | VLA | <details><summary>18 pa...</summary><p>18 pages, 12 figures, 18 tables. This revision adds ablations over all 3,189 REVERIE-CE val-unseen episodes for both training rounds and expands the analysis of how goal reaching, stopping and recovery transfer to NavRAG-CE. Code, model weights and navigation demos are available at https://jinze-tao.github.io/H2E-What-Can-a-VLA-Learn-from-the-Agent-That-Calls-It/</p></details> |
-| **[Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation](http://arxiv.org/abs/2612.36909v1)** | 2026-12-22 | VLA |  |
-| **[UniHM: Unified Dexterous Hand Manipulation with Vision Language Model](http://arxiv.org/abs/2603.00732v2)** | 2026-12-22 | VLA | <details><summary>Accep...</summary><p>Accepted by ICLR 2026</p></details> |
-| **[HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models](http://arxiv.org/abs/2612.36753v1)** | 2026-12-22 | VLA, WAM | 14 pages, 2 figures |
+| **[PerturBot: Breaking Shortcut Priors in Vision-Language-Action Models with Perturbative Training](http://arxiv.org/abs/2610.04616v2)** | 2026-12-23 | VLA |  |
+| **[General Covariant Action Modeling: Constructing Generalized Manifolds via Spatio-Temporal Decoupling](http://arxiv.org/abs/2606.00110v2)** | 2026-12-23 | VLA |  |
+| **[StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models](http://arxiv.org/abs/2612.34336v2)** | 2026-12-23 | VLA | <details><summary>Accep...</summary><p>Accepted to AAAI 2027. 9 pages, 3 figures, 4 tables. Code: https://github.com/peacelwh/StateVLA</p></details> |
+| **[dVLA: Diffusion Vision-Language-Action Model with Multimodal Chain-of-Thought](http://arxiv.org/abs/2509.25681v2)** | 2026-12-23 | VLA |  |
+| **[MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](http://arxiv.org/abs/2612.39048v1)** | 2026-12-23 | VLA | 8 pages, 6 figures |
+| **[PF-RL: Progress Field Reinforcement Learning via Goal-Conditioned Value Geometry for Vision-Language-Action Models](http://arxiv.org/abs/2609.32634v2)** | 2026-12-23 | VLA | <details><summary>Withd...</summary><p>Withdrawn by the authors due to an experimental data error in Section 5.3 (Figures 4(b) and 4(c)) that invalidates the corresponding results and conclusions</p></details> |
+| **[Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](http://arxiv.org/abs/2612.35592v2)** | 2026-12-23 | VLA, WM |  |
+| **[Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation](http://arxiv.org/abs/2612.38688v1)** | 2026-12-23 | VLA, WM | <details><summary>21 pa...</summary><p>21 pages, 2 figures, 5 tables</p></details> |
+| **[Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation](http://arxiv.org/abs/2608.30880v3)** | 2026-12-23 | VLA, WAM |  |
+| **[TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation](http://arxiv.org/abs/2612.32937v2)** | 2026-12-23 | VLA |  |
+| **[Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning](http://arxiv.org/abs/2612.38580v1)** | 2026-12-23 | VLA | 10 pages |
+| **[ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](http://arxiv.org/abs/2612.38559v1)** | 2026-12-23 | VLA | <details><summary>18 pa...</summary><p>18 pages, 5 figures. Accepted as a conference paper at ICLR 2027. Code: https://github.com/AFARI-Research/ReTranDrive</p></details> |
+| **[OmniSAT: Compact Action Token, Faster Auto Regression](http://arxiv.org/abs/2510.09667v2)** | 2026-12-23 | VLA | Incomplete paper |
+| **[ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models](http://arxiv.org/abs/2603.17850v4)** | 2026-12-23 | VLA | <details><summary>Corre...</summary><p>Corrected the author order in the metadata to match the PDF</p></details> |
+| **[F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement](http://arxiv.org/abs/2609.35575v3)** | 2026-12-23 | VLA | <details><summary>Accep...</summary><p>Accepted to AAAI 2027. Project page: https://yuj0e.github.io/F4R_Website</p></details> |
 
 ## World Action Model (WAM)
 | **Title** | **Date** | **Directions** | **Comment** |
 | --- | --- | --- | --- |
-| **[EndoWAM: A Grounded World-Action Model for Generalizable Endoscopic Navigation](http://arxiv.org/abs/2608.01221v4)** | 2026-12-22 | WAM, WM | <details><summary>31 pa...</summary><p>31 pages, 14 figures. Expanded experiments and ablations, added trajectory error analysis, and detailed the evaluation protocols in the appendices</p></details> |
+| **[Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](http://arxiv.org/abs/2612.39582v1)** | 2026-12-23 | WAM | <details><summary>10 pa...</summary><p>10 pages, 2 figures, 6 tables</p></details> |
+| **[Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](http://arxiv.org/abs/2612.39252v1)** | 2026-12-23 | WAM | <details><summary>20 pa...</summary><p>20 pages, 6 figures, 13 tables. Project page: https://robbyant-research.github.io/Ego2Dex/</p></details> |
+| **[SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow](http://arxiv.org/abs/2612.38982v1)** | 2026-12-23 | WAM, WM |  |
+| **[LAW: Unifying Language, Action, and World Modeling for Agentic Physical Intelligence](http://arxiv.org/abs/2610.23334v3)** | 2026-12-23 | WAM, WM |  |
+| **[HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation](http://arxiv.org/abs/2612.38369v1)** | 2026-12-23 | WAM |  |
+| **[TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement](http://arxiv.org/abs/2612.34417v2)** | 2026-12-23 | WAM | <details><summary>28 pa...</summary><p>28 pages, including supplementary material</p></details> |
+| **[CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models](http://arxiv.org/abs/2612.05381v2)** | 2026-12-23 | WAM |  |
+| **[WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models](http://arxiv.org/abs/2612.38068v1)** | 2026-12-22 | WAM | <details><summary>9 pag...</summary><p>9 pages, 6 figures, 7 tables</p></details> |
+| **[EndoWAM: A Grounded World-Action Model for Generalizable Endoscopic Navigation](http://arxiv.org/abs/2608.01221v4)** | 2026-12-22 | WAM | <details><summary>31 pa...</summary><p>31 pages, 14 figures. Expanded experiments and ablations, added trajectory error analysis, and detailed the evaluation protocols in the appendices</p></details> |
 | **[CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models](http://arxiv.org/abs/2612.36925v1)** | 2026-12-22 | WAM |  |
 | **[WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur](http://arxiv.org/abs/2612.36837v1)** | 2026-12-22 | WAM | <details><summary>Proje...</summary><p>Project page and code: https://reachomk.github.io/wheremoves/</p></details> |
-| **[World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](http://arxiv.org/abs/2612.36783v1)** | 2026-12-22 | WAM, WM |  |
+| **[World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](http://arxiv.org/abs/2612.36783v1)** | 2026-12-22 | WAM |  |
 | **[Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models](http://arxiv.org/abs/2612.36341v1)** | 2026-12-22 | WAM |  |
 | **[4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation](http://arxiv.org/abs/2612.36281v1)** | 2026-12-22 | WAM | <details><summary>25 pa...</summary><p>25 pages, 11 figures, 18 tables. Project page: https://haoming99.github.io/4DTac</p></details> |
-| **[REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation](http://arxiv.org/abs/2612.35153v1)** | 2026-12-21 | WAM | <details><summary>Proje...</summary><p>Project page: https://theia0001.github.io/rearview/</p></details> |
-| **[FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents](http://arxiv.org/abs/2612.34891v1)** | 2026-12-21 | WAM |  |
-| **[Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratories](http://arxiv.org/abs/2606.31037v3)** | 2026-12-21 | WAM | <details><summary>Proje...</summary><p>Project page: https://labimus.github.io/</p></details> |
-| **[TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement](http://arxiv.org/abs/2612.34417v1)** | 2026-12-21 | WAM | <details><summary>28 pa...</summary><p>28 pages, including supplementary material</p></details> |
-| **[Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](http://arxiv.org/abs/2612.18668v4)** | 2026-12-21 | WAM | <details><summary>Proje...</summary><p>Project page: https://thinkercosmos.ubtrobot.com/thinker-rsi/</p></details> |
-| **[GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives](http://arxiv.org/abs/2609.39601v4)** | 2026-12-21 | WAM | <details><summary>64 pa...</summary><p>64 pages, including supplementary material. Project page: https://groundingpi.github.io/ Code: https://github.com/groundingpi/GroundingPI Model: https://huggingface.co/GroundingPI/GroundingPI</p></details> |
-| **[Where Thought Meets the World: Anatomy of Embodied Agent Harnesses](http://arxiv.org/abs/2612.33998v1)** | 2026-12-21 | WAM | <details><summary>71 pa...</summary><p>71 pages, 7 figures, 3 tables</p></details> |
-| **[Democritus: Hierarchical Semantic Post-Training for World-Action Models](http://arxiv.org/abs/2612.33364v1)** | 2026-12-20 | WAM |  |
-| **[An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation](http://arxiv.org/abs/2612.33305v1)** | 2026-12-20 | WAM |  |
+| **[CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](http://arxiv.org/abs/2612.35237v1)** | 2026-12-21 | WAM | 16 pages, 11 figures |
 
 ## World Model (WM)
 | **Title** | **Date** | **Directions** | **Comment** |
 | --- | --- | --- | --- |
-| **[EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](http://arxiv.org/abs/2612.37754v1)** | 2026-12-22 | WM | <details><summary>Proje...</summary><p>Project Page: https://kyungwoncho.github.io/EgoUniVerse/</p></details> |
-| **[Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models](http://arxiv.org/abs/2612.37707v1)** | 2026-12-22 | WM |  |
-| **[VoxWM: A Self-Evolving Voxel World Model](http://arxiv.org/abs/2612.37697v1)** | 2026-12-22 | WM | <details><summary>23 pa...</summary><p>23 pages, 12 figures, 17 tables. Project page: https://mengmaor.github.io/VoxWM/</p></details> |
-| **[Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](http://arxiv.org/abs/2612.37691v1)** | 2026-12-22 | WM |  |
-| **[RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](http://arxiv.org/abs/2612.37619v1)** | 2026-12-22 | WM | <details><summary>30 pa...</summary><p>30 pages, including supplementary material</p></details> |
-| **[Embodied Tree of Thoughts: Deliberate Manipulation Planning with Embodied World Model](http://arxiv.org/abs/2512.08188v2)** | 2026-12-22 | WM | <details><summary>8 pag...</summary><p>8 pages. Author accepted manuscript. Wenjiang Xu and Mingkang Zhang contributed equally</p></details> |
-| **[Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](http://arxiv.org/abs/2612.37544v1)** | 2026-12-22 | WM | <details><summary>David...</summary><p>David Vander Mijnsbrugge and Ciem Cornelissen contributed equally (alphabetical order). 41 pages (9 pages main text), 15 figures</p></details> |
-| **[Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering](http://arxiv.org/abs/2612.35256v2)** | 2026-12-22 | WM | <details><summary>We ne...</summary><p>We need to add more experiments before the submission</p></details> |
-| **[MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection](http://arxiv.org/abs/2611.25194v3)** | 2026-12-22 | WM | <details><summary>Accep...</summary><p>Accepted at WACV 2027</p></details> |
-| **[HAIC: Humanoid Agile Object Interaction Control via Dynamics-Aware World Model](http://arxiv.org/abs/2602.11758v3)** | 2026-12-22 | WM | <details><summary>RSS 2...</summary><p>RSS 2026. Webpage: https://haic-humanoid.github.io/</p></details> |
-| **[When World Models Stall: Execution-Conditioned Planning in Latent Space](http://arxiv.org/abs/2612.37206v1)** | 2026-12-22 | WM | <details><summary>27 pa...</summary><p>27 pages, 13 figures, 22 tables. Project page: https://ecp-jepa.github.io/ . Code: https://github.com/Celveen/ECP-JEPA</p></details> |
-| **[RGBMimic: Direct Humanoid Control from Monocular RGB Video](http://arxiv.org/abs/2612.37182v1)** | 2026-12-22 | WM |  |
-| **[PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models](http://arxiv.org/abs/2612.28310v2)** | 2026-12-22 | WM | <details><summary>33 pa...</summary><p>33 pages, 8 figures, 25 tables. Project page: https://pianodream.github.io</p></details> |
-| **[Context Is King: How In-Context Specification Shapes the Geometry of Concepts](http://arxiv.org/abs/2607.24425v2)** | 2026-12-22 | WM |  |
-| **[JEPA Dots 2: Toward General Physical Intelligence](http://arxiv.org/abs/2612.36972v1)** | 2026-12-22 | WM |  |
+| **[MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](http://arxiv.org/abs/2612.39768v1)** | 2026-12-23 | WM | <details><summary>19 pa...</summary><p>19 pages, 9 figures, 18 tables</p></details> |
+| **[SolarWM-Lite: Less Is More for Interactive World Models](http://arxiv.org/abs/2612.39765v1)** | 2026-12-23 | WM | <details><summary>23 pa...</summary><p>23 pages, 21 figures, 10 tables</p></details> |
+| **[Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering](http://arxiv.org/abs/2612.35256v3)** | 2026-12-23 | WM |  |
+| **[world2vec: Mechanistic world models through latent dynamics learning](http://arxiv.org/abs/2610.40637v2)** | 2026-12-23 | WM | <details><summary>https...</summary><p>https://worldmodels.science/</p></details> |
+| **[Interpretable Speaker Verification via a Structured Speaker World Model](http://arxiv.org/abs/2612.39660v1)** | 2026-12-23 | WM | <details><summary>5 pag...</summary><p>5 pages, 2 figures, 3 tables</p></details> |
+| **[The Geometry of Action-Induced Change in World Models](http://arxiv.org/abs/2612.39633v1)** | 2026-12-23 | WM |  |
+| **[Towards Supply Chain World Models: LLM-Driven Knowledge Graph Reasoning for Logically Consistent Synthetic Data Generation](http://arxiv.org/abs/2605.26823v2)** | 2026-12-23 | WM | <details><summary>Code ...</summary><p>Code available at https://github.com/Yunbo-max/TabKG</p></details> |
+| **[WorldVerse: Any Views To Compose, One World To Traverse](http://arxiv.org/abs/2612.39578v1)** | 2026-12-23 | WM | <details><summary>Proje...</summary><p>Project Page: https://world-verse.github.io</p></details> |
+| **[FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation](http://arxiv.org/abs/2612.39492v1)** | 2026-12-23 | WM | <details><summary>9 pag...</summary><p>9 pages, 9 figures, 6 tables. Project page: https://fastwhirl.github.io/</p></details> |
+| **[Adaptive Latent Capacity for World Models](http://arxiv.org/abs/2609.32921v3)** | 2026-12-23 | WM |  |
+| **[MV-JEPA: A World Model for Planning across Observation Conditions](http://arxiv.org/abs/2612.39254v1)** | 2026-12-23 | WM | <details><summary>14 pa...</summary><p>14 pages, 4 figures, 8 tables. Code: https://github.com/Qingfeng-Liu/MV-JEPA</p></details> |
+| **[DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](http://arxiv.org/abs/2612.39173v1)** | 2026-12-23 | WM |  |
+| **[Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos](http://arxiv.org/abs/2612.39166v1)** | 2026-12-23 | WM | <details><summary>30 pa...</summary><p>30 pages, including supplementary material</p></details> |
+| **[CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking](http://arxiv.org/abs/2612.39117v1)** | 2026-12-23 | WM | <details><summary>10 pa...</summary><p>10 pages, 7 figures, 6 tables. Project page: https://liang208263769-bit.github.io/CoastWM ; Code: https://github.com/liang208263769-bit/CoastWM ; Models: https://huggingface.co/liang208263769-bit/CoastWM</p></details> |
+| **[StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render](http://arxiv.org/abs/2612.39090v1)** | 2026-12-23 | WM | <details><summary>Proje...</summary><p>Project Page: https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/</p></details> |
 
